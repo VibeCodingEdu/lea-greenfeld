@@ -1,3 +1,5 @@
 # לאה בלומה גרינפלד (1927–2016)
 
-מגיור לארץ ישראל. הדף: index.html (להוריד ולפתוח בדפדפן).
+מגיור לארץ ישראל.
+
+https://vibecodingedu.github.io/lea-greenfeld/
